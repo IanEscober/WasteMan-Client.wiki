@@ -23,3 +23,4 @@ npm install
 ```console
 npm start
 ```
+5. The client should be running on the localhost and on a specific port e.g. `https://localhost:3000/`
