@@ -1,5 +1,5 @@
 # WasteMan-Client
-Yeet
+Welcome to the Wiki
 
 ## README
 [README](https://github.com/IanEscober/WasteMan-Client/blob/master/README.md)
